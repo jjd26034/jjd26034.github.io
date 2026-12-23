@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻do传媒_短视频内容制作与品牌营销服务_成都全域推广机构</title>
+<meta name="description" content="麻do传媒是成都本土内容营销机构，专注短视频内容制作、品牌策划、达人共创与全域推广，服务餐饮、文旅与消费品牌，提供可量化传播方案。">
+<meta name="keywords" content="麻do传媒,短视频内容制作,品牌营销策划,成都传媒公司,达人共创,全域推广">
+<meta property="og:title" content="麻do传媒_短视频内容制作与品牌营销服务_成都全域推广机构">
+<meta property="og:description" content="麻do传媒专注短视频内容制作与品牌营销，用内容与数据驱动品牌增长。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.madomedias.com/">
+<style>
+:root{
+  --brand:#123a63;
+  --brand-2:#1f6ba8;
+  --accent:#f2903b;
+  --accent-2:#e2662f;
+  --ink:#1b2530;
+  --ink-2:#4a5c6c;
+  --line:#dde5ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --ok:#1d8f6a;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(18,58,99,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-2)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.28rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:inline-block}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.3rem}
+.nav a{
+  padding:.45rem .78rem;border-radius:999px;color:var(--ink);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f1f9;color:var(--brand-2)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;margin:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(18,58,99,.08);
+  }
+  .nav.open{max-height:26rem}
+  .nav a{padding:.9rem 1.4rem;border-radius:0;border-top:1px solid var(--line)}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(12,38,66,.94),rgba(22,86,140,.82)),
+    url("https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:4.2rem 0}
+.hero p{color:#dce9f5}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(242,144,59,.22);border:1px solid rgba(242,144,59,.5);
+  padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem;color:#ffd9b3;font-weight:600;
+}
+.hero h1{color:#fff}
+.hero h1 span{color:#ffb877}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  border-radius:999px;padding:.78rem 1.5rem;font-size:.96rem;font-weight:600;
+  transition:transform .18s ease,box-shadow .18s ease,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 10px 22px rgba(226,102,47,.35)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 14px 28px rgba(226,102,47,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.8rem}
+.hero-stats b{display:block;font-size:1.4rem;color:#ffb877;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#cfe0ef}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.hero-card h3{color:var(--brand);margin-bottom:.5rem}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.hero-card li{display:flex;gap:.5rem;padding:.36rem 0;color:var(--ink-2);border-bottom:1px dashed var(--line)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card li::before{content:"▸";color:var(--accent);font-weight:700}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent-2);font-weight:700;font-size:.83rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head p{margin-bottom:0}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g3,.g2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 4px 14px rgba(18,58,99,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd6ea}
+.card h3{color:var(--brand)}
+.card .tagline{font-size:.82rem;color:var(--accent-2);font-weight:700;letter-spacing:.06em}
+.card p{font-size:.94rem;margin-bottom:0}
+
+/* 服务 */
+.services{background:#fff;border-block:1px solid var(--line)}
+.service-card{position:relative;overflow:hidden}
+.service-card .num{
+  position:absolute;right:.9rem;top:.4rem;font-size:2.6rem;font-weight:800;
+  color:#eef4fa;line-height:1;pointer-events:none;
+}
+.service-card p{position:relative;z-index:1}
+
+/* 作品 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.work{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.work figure{margin:0;position:relative;overflow:hidden;background:#dae6f1}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.work:hover img{transform:scale(1.06)}
+.work .work-body{padding:1.1rem 1.2rem 1.3rem}
+.work h3{margin-bottom:.35rem}
+.work .meta{font-size:.82rem;color:#7f93a5;margin-bottom:.5rem}
+.work .fav{
+  position:absolute;right:.7rem;top:.7rem;border:0;border-radius:999px;
+  background:rgba(255,255,255,.92);width:2.2rem;height:2.2rem;cursor:pointer;
+  font-size:1rem;color:#9aaaba;line-height:1;display:grid;place-items:center;
+  transition:transform .18s,color .2s,background .2s;
+}
+.work .fav:hover{transform:scale(1.1)}
+.work .fav.on{color:#fff;background:var(--accent-2)}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 搜索 */
+.search-wrap{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.search-wrap input{
+  flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,107,168,.14)}
+
+/* 数据/流程 */
+.process{background:linear-gradient(160deg,#0f2f52,#1a4d7c);color:#fff}
+.process .section-head h2,.process .section-head .kicker{color:#fff}
+.process .section-head p{color:#c6d8ea}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1.2rem;
+}
+.step b{display:block;color:#ffb877;font-size:1.05rem;margin-bottom:.3rem}
+.step p{color:#c6d8ea;font-size:.92rem;margin:0}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* 声音 */
+.voices{background:#fff;border-top:1px solid var(--line)}
+.voice{padding:1.3rem}
+.voice .quote{font-size:.98rem;color:var(--ink);font-weight:500}
+.voice .who{font-size:.84rem;color:#7f93a5;margin-top:.7rem}
+.voice .like-row{display:flex;align-items:center;gap:.6rem;margin-top:1rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.36rem .9rem;font-size:.85rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent-2)}
+.like-btn.on{background:#fff2e7;border-color:var(--accent);color:var(--accent-2);font-weight:700}
+.link-copy{
+  border:0;background:transparent;color:var(--brand-2);font-size:.84rem;cursor:pointer;padding:.3rem .2rem;
+}
+.link-copy:hover{text-decoration:underline}
+
+/* FAQ */
+.faq{background:var(--bg)}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .arrow{transition:transform .25s ease;color:var(--accent-2);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item.open .faq-a{max-height:20rem}
+.faq-a p{padding:0 1.1rem 1.1rem;margin:0;font-size:.94rem}
+
+/* 咨询 */
+.contact{background:#fff;border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+form .field{margin-bottom:.9rem}
+form label{display:block;font-size:.88rem;font-weight:600;margin-bottom:.3rem;color:var(--ink)}
+form input,form select,form textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fdfefe;
+}
+form input:focus,form select:focus,form textarea:focus{
+  outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,107,168,.14);
+}
+.form-note{font-size:.82rem;color:#7f93a5;margin-top:.6rem}
+.form-ok{
+  display:none;background:#e9f7f1;border:1px solid #b7e3d3;color:#146c51;
+  padding:.8rem 1rem;border-radius:10px;font-size:.92rem;margin-bottom:.9rem;
+}
+.info-list{list-style:none;padding:0;margin:0;font-size:.95rem}
+.info-list li{padding:.6rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.info-list li strong{color:var(--brand);display:inline-block;min-width:5.4rem}
+
+/* footer */
+.site-footer{background:#0e2b49;color:#c3d5e6;padding:2.4rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.4rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#c3d5e6}
+.site-footer a:hover{color:#ffb877}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{padding:.25rem 0}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;text-align:center;color:#8ea8c0;font-size:.84rem}
+
+/* 回到顶部 + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#16293d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.hidden{display:none !important}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"麻do传媒",
+  "alternateName":"麻do传媒内容营销机构",
+  "url":"https://www.madomedias.com/",
+  "description":"麻do传媒是成都本土内容营销机构，专注短视频内容制作、品牌营销策划与全域推广。",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"成都",
+    "addressRegion":"四川",
+    "addressCountry":"CN"
+  },
+  "sameAs":["https://www.madomedias.com/"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>麻do传媒</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#services">服务内容</a>
+      <a href="#works">案例作品</a>
+      <a href="#process">合作流程</a>
+      <a href="#voices">客户声音</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">成都 · 内容营销机构</span>
+        <h1 id="heroTitle">麻do传媒：让品牌<span>被看见</span>，也让内容<span>被记住</span></h1>
+        <p>麻do传媒深耕短视频内容制作与品牌营销策划，为餐饮、文旅、生活方式与消费品牌提供从选题、拍摄、剪辑到投放的完整内容链路。我们不追逐一次性的曝光，而是用稳定的内容节奏和可量化的传播指标，帮品牌在成都本地市场建立起持续被讨论、被搜索、被信任的声音。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <a class="btn btn-ghost" href="#works">查看案例作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>620+</b><span>累计合作项目</span></div>
+          <div><b>1.8亿</b><span>内容累计播放</span></div>
+          <div><b>4.9分</b><span>客户长期复投率</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="麻do传媒服务亮点">
+        <h3>我们擅长的事</h3>
+        <ul>
+          <li>品牌定位梳理与内容策略输出</li>
+          <li>短视频脚本、拍摄与后期一体的制作</li>
+          <li>本地达人与垂类创作者的共创合作</li>
+          <li>小红书、抖音、视频号多平台分发</li>
+          <li>投放数据复盘与内容迭代建议</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section class="services" id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Our Services</span>
+        <h2 id="servicesTitle">麻do传媒的核心服务</h2>
+        <p>一个品牌要被记住，靠的不是一条爆款，而是一套可持续的内容系统。麻do传媒把策划、制作、分发与复盘串成一条完整链路，让每一支视频都能承担明确的传播任务。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card service-card">
+          <span class="num">01</span>
+          <h3>品牌内容策略</h3>
+          <p>从品牌现状、竞争环境与目标人群出发，梳理差异化内容主线，输出年度内容日历与选题库，让后续每一支视频都有清晰落点，而不是临时拼凑。</p>
+        </article>
+        <article class="card service-card">
+          <span class="num">02</span>
+          <h3>短视频内容制作</h3>
+          <p>涵盖脚本撰写、分镜设计、拍摄执行、剪辑包装与字幕配音。麻do传媒拥有稳定摄制团队与本地场景资源，可完成探店、口播、剧情、产品演示等多种形式。</p>
+        </article>
+        <article class="card service-card">
+          <span class="num">03</span>
+          <h3>达人共创与投放</h3>
+          <p>筛选与品牌调性契合的创作者，围绕真实体验进行内容共创，再结合平台的人群定向与自然流量，形成“达人内容+品牌自播”的组合传播。</p>
+        </article>
+        <article class="card service-card">
+          <span class="num">04</span>
+          <h3>全域内容分发</h3>
+          <p>针对抖音、小红书、视频号、B站等平台做差异化剪辑与标题优化，统一品牌视觉规范，让同一份素材在不同平台获得更匹配的呈现方式。</p>
+        </article>
+        <article class="card service-card">
+          <span class="num">05</span>
+          <h3>数据复盘与迭代</h3>
+          <p>每条内容上线后追踪完播率、互动率、搜索词变化与转化线索，建立周度复盘机制，把有效经验沉淀为可复用的内容模板，减少无效试错成本。</p>
+        </article>
+        <article class="card service-card">
+          <span class="num">06</span>
+          <h3>线下活动内容化</h3>
+          <p>把发布会、快闪、门店开业等线下场景转化为可持续传播的内容资产，通过现场纪实、人物访谈与二次创作延长活动的话题周期与传播半径。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="worksTitle">麻do传媒近期案例</h2>
+        <p>以下为麻do传媒参与策划与制作的代表性内容项目，涵盖餐饮门店、城市文旅、生活消费等方向，可按标签筛选查看。</p>
+      </div>
+
+      <div class="search-wrap">
+        <input type="search" id="workSearch" placeholder="搜索案例关键词，如：探店、品牌片、茶饮" aria-label="搜索案例">
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="餐饮">餐饮</button>
+        <button class="chip" data-filter="文旅">文旅</button>
+        <button class="chip" data-filter="消费">消费</button>
+        <button class="chip" data-filter="品牌片">品牌片</button>
+      </div>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card work" data-tag="餐饮" data-text="火锅门店探店 内容矩阵 成都 本地生活">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=60" alt="麻do传媒为火锅门店拍摄的探店短视频现场，展示热气腾腾的锅底与门店环境" loading="lazy">
+            <button class="fav" aria-label="收藏案例：火锅门店内容矩阵" data-title="火锅门店内容矩阵">♡</button>
+          </figure>
+          <div class="work-body">
+            <h3>火锅门店月度探店内容矩阵</h3>
+            <p class="meta">餐饮 · 成都 · 短视频内容制作</p>
+            <p>围绕锅底工艺、招牌菜品与服务细节，麻do传媒为门店规划了12条月度内容，配合本地达人共创，帮助门店在工作日时段获得稳定到店客流。</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tag="文旅" data-text="城市文旅 宣传片 街巷 人文 成都">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=900&q=60" alt="麻do传媒拍摄的城市文旅内容画面，记录老街区与市井生活的人文气息" loading="lazy">
+            <button class="fav" aria-label="收藏案例：城市街巷文旅片" data-title="城市街巷文旅片">♡</button>
+          </figure>
+          <div class="work-body">
+            <h3>城市街巷文旅形象片</h3>
+            <p class="meta">文旅 · 城市形象 · 品牌片</p>
+            <p>以普通人的一天为线索，记录街巷、早市与老店，用轻叙事的方式呈现城市温度，作为区域文旅账号的年度主推内容发布。</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tag="消费" data-text="新中式茶饮 品牌故事 产品视觉">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=60" alt="麻do传媒为新中式茶饮品牌拍摄的产品特写，展示饮品色泽与杯身设计" loading="lazy">
+            <button class="fav" aria-label="收藏案例：新中式茶饮品牌故事" data-title="新中式茶饮品牌故事">♡</button>
+          </figure>
+          <div class="work-body">
+            <h3>新中式茶饮品牌故事系列</h3>
+            <p class="meta">消费 · 产品内容 · 达人共创</p>
+            <p>从原料溯源到门店出品，用三支短片讲清品牌的核心差异，并同步输出图文内容，形成线上种草与线下体验的衔接。</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tag="品牌片" data-text="家居 品牌形象 质感 人物访谈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=900&q=60" alt="麻do传媒拍摄的家居品牌形象片，画面呈现木质家具与自然光线下的居家空间" loading="lazy">
+            <button class="fav" aria-label="收藏案例：家居品牌年度形象片" data-title="家居品牌年度形象片">♡</button>
+          </figure>
+          <div class="work-body">
+            <h3>家居品牌年度形象片</h3>
+            <p class="meta">品牌片 · 质感影像 · 人物访谈</p>
+            <p>通过设计师与用户的双线访谈，把产品参数转译成生活场景中的真实感受，降低消费者的理解门槛，提升品牌好感度。</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tag="消费" data-text="烘焙 门店开业 快闪 活动内容">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=60" alt="麻do传媒记录的烘焙门店开业活动现场，展示新鲜出炉的面包陈列" loading="lazy">
+            <button class="fav" aria-label="收藏案例：烘焙门店开业内容" data-title="烘焙门店开业内容">♡</button>
+          </figure>
+          <div class="work-body">
+            <h3>烘焙门店开业内容化传播</h3>
+            <p class="meta">消费 · 开业活动 · 内容运营</p>
+            <p>把开业首周拆分为预热、现场与回访三个阶段，用连续更新维持话题热度，让一次性的活动沉淀为可持续搜索的门店内容资产。</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tag="文旅" data-text="乡村民宿 在地体验 旅行内容">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=60" alt="麻do传媒为乡村民宿拍摄的旅行内容，展示山间清晨的自然景色与住宿环境" loading="lazy">
+            <button class="fav" aria-label="收藏案例：乡村民宿在地体验" data-title="乡村民宿在地体验">♡</button>
+          </figure>
+          <div class="work-body">
+            <h3>乡村民宿在地体验企划</h3>
+            <p class="meta">文旅 · 民宿 · 旅行内容</p>
+            <p>围绕“住一晚、走一趟、吃一桌”设计内容结构，强调在地食材与手作体验，帮助民宿在周末住宿市场中形成清晰识别。</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配到相关案例，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="process" id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How We Work</span>
+        <h2 id="processTitle">麻do传媒的合作流程</h2>
+        <p>内容项目最怕沟通断层。麻do传媒把合作拆成四个清晰阶段，每个阶段都有明确的交付物与确认节点，让品牌方随时知道进展与方向。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>① 需求沟通</b>
+          <p>了解品牌现状、目标人群与传播诉求，确认平台方向、内容形式与预算边界，输出一份可执行的项目说明。</p>
+        </div>
+        <div class="step">
+          <b>② 策略与脚本</b>
+          <p>完成内容主线梳理与首批脚本撰写，提交分镜与拍摄方案，经确认后进入筹备，避免拍摄现场反复调整。</p>
+        </div>
+        <div class="step">
+          <b>③ 拍摄与后期</b>
+          <p>按分镜执行拍摄，完成剪辑、调色、字幕与音乐包装，提供两轮修改机会，确保成片符合平台规范与品牌调性。</p>
+        </div>
+        <div class="step">
+          <b>④ 分发与复盘</b>
+          <p>协助账号发布与标题优化，追踪核心数据表现，形成复盘文档，为下一阶段内容迭代提供依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 客户声音 -->
+  <section class="voices" id="voices" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Client Voices</span>
+        <h2 id="voicesTitle">合作方怎么说</h2>
+        <p>来自餐饮、文旅与消费品牌负责人的真实反馈片段。点击心形可以为这条反馈点赞，数字会实时变化。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card voice">
+          <p class="quote">“麻do传媒的团队做事很稳，从选题到成片几乎没有返工。最让我们满意的是他们不只会拍，还会告诉我们为什么要这么拍。”</p>
+          <p class="who">— 成都某连锁火锅品牌市场负责人</p>
+          <div class="like-row">
+            <button class="like-btn" data-base="128">♡ 点赞 <span>128</span></button>
+            <button class="link-copy" data-copy="麻do传媒客户反馈">复制引用</button>
+          </div>
+        </article>
+        <article class="card voice">
+          <p class="quote">“文旅内容很容易拍得空泛，麻do传媒把镜头对准了真实的人和日常，发布之后本地账号的互动明显活跃了很多。”</p>
+          <p class="who">— 区域文旅账号运营负责人</p>
+          <div class="like-row">
+            <button class="like-btn" data-base="96">♡ 点赞 <span>96</span></button>
+            <button class="link-copy" data-copy="麻do传媒客户反馈">复制引用</button>
+          </div>
+        </article>
+        <article class="card voice">
+          <p class="quote">“他们给我们的内容日历很实用，门店每周都有东西可发。达人共创也是按调性选人，不是随便找人念稿。”</p>
+          <p class="who">— 新中式茶饮品牌创始人</p>
+          <div class="like-row">
+            <button class="like-btn" data-base="154">♡ 点赞 <span>154</span></button>
+            <button class="link-copy" data-copy="麻do传媒客户反馈">复制引用</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于麻do传媒的服务范围、报价方式与合作周期，以下是最常被问到的问题。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻do传媒主要服务哪些类型的品牌？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>麻do传媒以成都本地市场为起点，主要服务餐饮门店、文旅机构、生活消费与家居品牌。我们更擅长需要“被体验、被记住”的品类，因为这类内容依赖真实场景与细节表达，正是我们团队的长处。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一次短视频内容制作的周期大概多久？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>通常从需求确认到成片交付需要七到十五个工作日。若涉及达人协调、特殊场地或多机位拍摄，周期会相应延长。我们会在项目启动时给出明确的时间表，并在关键节点做进度同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">报价方式是怎样的？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>麻do传媒按项目内容复杂度报价，常见方式包括单条内容制作费、月度内容包与年度策略合作三种。费用与拍摄天数、场景数量、后期包装难度及是否需要达人共创相关，我们会先了解需求再给出透明清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否只做成片，不负责后续分发？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不是。麻do传媒提供从策划到分发的完整服务。多数合作项目中，我们会协助完成多平台剪辑适配、标题与封面优化，并在发布后追踪数据表现，作为下一轮内容调整的依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容效果如何衡量？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>我们会结合完播率、互动率、搜索词变化、主页访问与线索量等指标做综合评估，而不是只看单条播放量。对门店类客户，我们也会关注到店转化与用户评论中的高频关键词，用真实反馈判断内容是否说到了点上。</p></div>
+        </div>
+      </div>
+      <div class="hero-actions" style="margin-top:1.4rem">
+        <button class="btn btn-primary" id="openHelp">向我推荐内容方案</button>
+        <button class="btn btn-ghost" id="shareBtn" style="color:var(--brand);border-color:var(--line)">分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="contact" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contactTitle">和麻do传媒聊聊你的品牌</h2>
+        <p>留下你的需求，我们会在一个工作日内回复，并附上一份初步的内容方向建议。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="form-ok" id="formOk">已收到你的信息，麻do传媒会在一个工作日内与你联系。</div>
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="cname">你的称呼</label>
+              <input id="cname" name="name" type="text" placeholder="如：王女士" required>
+            </div>
+            <div class="field">
+              <label for="cbrand">品牌或门店名称</label>
+              <input id="cbrand" name="brand" type="text" placeholder="如：某火锅门店" required>
+            </div>
+            <div class="field">
+              <label for="ctype">希望合作的内容类型</label>
+              <select id="ctype" name="type">
+                <option>短视频内容制作</option>
+                <option>品牌内容策略</option>
+                <option>达人共创与投放</option>
+                <option>线下活动内容化</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cmsg">简单描述你的需求</label>
+              <textarea id="cmsg" name="msg" rows="4" placeholder="例如：想为新开门店做一批探店内容"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交需求</button>
+            <p class="form-note">本页仅为演示提交，信息不会真实发送。</p>
+          </form>
+        </div>
+        <div>
+          <h3>联系方式</h3>
+          <ul class="info-list">
+            <li><strong>公司名称</strong>麻do传媒内容营销机构</li>
+            <li><strong>所在城市</strong>四川成都</li>
+            <li><strong>业务方向</strong>短视频内容制作 · 品牌营销策划 · 全域内容分发</li>
+            <li><strong>合作邮箱</strong>hello@madomedias.com</li>
+            <li><strong>沟通时间</strong>周一至周五 09:30—18:30</li>
+          </ul>
+          <p class="form-note" style="margin-top:.9rem">你也可以直接复制本页链接，把麻do传媒的服务介绍分享给团队伙伴。</p>
+          <button class="btn btn-primary" id="copyLink2">复制链接分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>麻do传媒</h3>
+        <p>麻do传媒是立足成都的内容营销机构，专注短视频内容制作、品牌营销策划与全域推广，用内容与数据帮助品牌被看见、被记住。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#services">服务内容</a></li>
+          <li><a href="#works">案例作品</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务方向</h3>
+        <ul>
+          <li>短视频内容制作</li>
+          <li>品牌营销策划</li>
+          <li>达人共创与投放</li>
+          <li>全域内容分发</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 麻do传媒 · 成都内容营销机构 · 本页内容为品牌介绍展示，部分案例为示意呈现</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('已复制本页链接'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('已复制本页链接'); }catch(e){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+
+  /* 案例筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('workSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var tag = w.getAttribute('data-tag') || '';
+      var text = (w.getAttribute('data-text') || '') + ' ' + w.querySelector('h3').textContent + ' ' + w.textContent;
+      var okTag = (currentFilter === 'all') || tag.indexOf(currentFilter) > -1;
+      var okKw = !kw || text.toLowerCase().indexOf(kw) > -1;
+      var show = okTag && okKw;
+      w.classList.toggle('hidden', !show);
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 收藏状态切换 */
+  Array.prototype.slice.call(document.querySelectorAll('.fav')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '♥' : '♡';
+      showToast(on ? '已收藏：' + (btn.getAttribute('data-title')||'该案例') : '已取消收藏');
+    });
+  });
+
+  /* 点赞数字变化 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var on = btn.classList.toggle('on');
+      var cur = parseInt(span.textContent, 10) || base;
+      span.textContent = on ? cur + 1 : Math.max(base, cur - 1);
+      if(on) showToast('感谢你的点赞');
+    });
+  });
+
+  /* 复制引用 */
+  Array.prototype.slice.call(document.querySelectorAll('.link-copy')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var txt = btn.getAttribute('data-copy') || '麻do传媒';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt + ' —— ' + window.location.href).then(function(){ showToast('已复制引用内容'); }, function(){ showToast('复制失败，请手动复制'); });
+      } else { fallbackCopy(txt); }
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 表单提交反馈 */
+  var form = document.getElementById('contactForm');
+  var formOk = document.getElementById('formOk');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var brand = document.getElementById('cbrand').value.trim();
+    if(!name || !brand){
+      showToast('请先填写称呼与品牌名称');
+      return;
+    }
+    formOk.style.display = 'block';
+    form.reset();
+    formOk.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  /* 分享提示 / 推荐弹窗 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    } else {
+      showToast('请复制本页链接分享给同事');
+    }
+  });
+  document.getElementById('openHelp').addEventListener('click', function(){
+    document.querySelector('.contact .section-head').scrollIntoView({behavior:'smooth', block:'start'});
+    showToast('请在下方表单留下需求，麻do传媒会给出建议');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
